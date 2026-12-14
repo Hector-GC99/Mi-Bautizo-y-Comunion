@@ -27,3 +27,11 @@ Si modificas la fecha, actualízala tanto en `index.html` como en `assets/js/mai
 ## Privacidad
 
 El sitio incluye nombres y fotografías personales y un enlace de ubicación. Confirma el consentimiento de las familias antes de publicar. GitHub Pages público no restringe el acceso a invitados. La etiqueta `noindex,nofollow` solicita a los buscadores no indexar el sitio, pero no lo hace privado. No se incluye el PDF original.
+
+## Vista previa al compartir (WhatsApp y redes)
+
+Se incluye `assets/img/portada-compartir.jpg`, JPEG de 1200 × 630 píxeles, y metadatos Open Graph en `index.html`.
+
+**Antes de publicar o actualizar**, abre `index.html` y sustituye todas las apariciones de `https://TU-USUARIO.github.io/TU-REPOSITORIO/` por la URL real de tu GitHub Pages, incluyendo la diagonal final. Por ejemplo: `https://miusuario.github.io/invitacion-comunion/`. No cambies el sufijo `assets/img/portada-compartir.jpg`.
+
+Sube `index.html` y la imagen en su carpeta correspondiente (o todo el ZIP extraído). Después del despliegue, comprueba que la URL pública de la imagen abre directamente y pega el enlace de la invitación en un chat de WhatsApp para comprobar la vista previa antes de enviarlo. La presentación y la caché dependen de cada aplicación. No se puede verificar una vista previa real sin la URL publicada.
