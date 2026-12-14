@@ -1,29 +1,10 @@
-# Invitación — Primera comunión y bautizo
+# Invitación — versión aprobada
 
-Sitio web estático basado en la vista previa aprobada. No requiere servidor, paquetes, base de datos ni compilación.
+Este paquete utiliza exactamente el HTML de la vista previa v5 completa aprobada. Los estilos, fotos, decoraciones y JavaScript están incorporados en index.html; no requieren archivos externos para renderizar. Solo se agregaron metadatos de la portada social con la URL definitiva.
 
-## Vista local
+## Publicación
+Extraer el ZIP. En el repositorio Mi-Bautizo-y-Comunion reemplazar index.html de la raíz y subir assets/img/portada-compartir.jpg en esa ruta. Conservar .nojekyll en la raíz. Los antiguos estilos y scripts no son necesarios ni se cargan. Si se mantienen otros archivos no afectan esta versión. Hacer commit en la rama configurada en Pages. Comprobar que el despliegue termine y recargar con Ctrl+F5.
 
-Extrae el ZIP y abre `index.html` en tu navegador. Las fotografías, los estilos y la cuenta regresiva funcionan localmente; el enlace de Google Maps requiere conexión a internet.
+URL: https://hector-gc99.github.io/Mi-Bautizo-y-Comunion/
 
-## Publicar con GitHub Pages
-
-1. Crea un repositorio público en GitHub, por ejemplo `invitacion-comunion`.
-2. Extrae el ZIP. Sube **el contenido extraído** a la raíz del repositorio (no el ZIP ni una carpeta contenedora). Conserva la estructura `assets/` y el archivo `.nojekyll`.
-3. En el repositorio abre **Settings → Pages**.
-4. En **Build and deployment**, selecciona **Deploy from a branch**.
-5. Selecciona la rama `main` (o la rama que contiene los archivos), carpeta `/ (root)` y pulsa **Save**.
-6. Cuando el despliegue termine, GitHub Pages mostrará la URL de tu sitio. En un repositorio de proyecto suele ser `https://TU-USUARIO.github.io/invitacion-comunion/`.
-
-## Editar la invitación
-
-- `index.html`: nombres, textos, fecha visible y enlace de ubicación.
-- `assets/css/styles.css`: colores, decoración y diseño adaptable.
-- `assets/js/main.js`: cuenta regresiva. Fecha configurada: 26 de diciembre de 2026, 2:00 p. m. (UTC−06:00).
-- `assets/img/`: cuatro fotografías originales y decoración floral.
-
-Si modificas la fecha, actualízala tanto en `index.html` como en `assets/js/main.js`.
-
-## Privacidad
-
-El sitio incluye nombres y fotografías personales y un enlace de ubicación. Confirma el consentimiento de las familias antes de publicar. GitHub Pages público no restringe el acceso a invitados. La etiqueta `noindex,nofollow` solicita a los buscadores no indexar el sitio, pero no lo hace privado. No se incluye el PDF original.
+La vista previa social depende de que la URL de la imagen sea pública y de la caché de cada plataforma. No se ha comprobado en WhatsApp tras publicar.
